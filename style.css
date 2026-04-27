@@ -1,0 +1,185 @@
+body
+{
+    background-color: palegoldenrod;
+}
+* 
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav
+{
+    height: 60px;
+    width: 100%;
+    background-color:black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+nav ul
+{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    height: 65px;
+    background-color: black;
+    color: white;
+}
+nav ul li 
+{   padding: 0 10px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 1.1rem;
+    border-radius: 20px;
+}
+.search input
+{
+    height: 30px;
+    border-radius: 12px;
+    margin-left: 8px;
+    padding: 0 8px;
+    font-size: small;
+  
+}
+.dropdown select
+{
+    height: 30px;
+    border-radius: 32px;
+    margin-left: 8px;
+    padding: 0 8px;
+    font-size: small
+}
+.brand input
+{
+height: 50px;
+border-radius: 50%;
+}
+.brand img
+{
+    height: 80px;
+    width: 95px;
+    cursor: pointer;
+    padding: 0 8px;
+    display: flex;
+}
+    
+.brand
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bolder;
+    font-size: 1.3rem;
+
+}
+.container
+{
+    min-height: 60vh;
+    background-color: black;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    margin: 23px auto;
+    width: 70%;
+    border-radius: 12px;
+    padding: 36px;
+    background-image: url('img/bg.jpg');
+    justify-content: space-between;
+   
+}
+
+
+.bottom
+{
+  position: sticky;
+  height: 100px;
+  background-color: black;
+  color: white;
+  bottom: 0px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+
+}
+.icons i
+{
+    height: 84%;
+    margin: 12px, 0px;
+    cursor: pointer;
+    font-size: 54rem;
+}
+
+#myprogressbar
+{
+    width: 80vw;
+    padding: 10px;
+    margin: 0px 10px;
+    font-size: larger;
+    cursor: pointer;
+}
+.songItem
+{
+    height: 50px;
+    width: 60%;
+    background-color: white;
+    color: black;
+    margin: 12px 0;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 30px;
+    display: flex;
+    padding: 25px;
+}
+
+.songItem img
+{
+    height: 30px;
+    width: 30px;
+    border-radius: 50px;
+    margin-left: 25px;
+ 
+}
+.songItem span
+{
+    font-size: 1rem;
+    font-weight: bold;
+    margin-left: 40px;
+}
+
+.timestamp i
+{
+    margin-left: 0px, 80px;
+    cursor: pointer;
+}
+.songinfo
+{
+    position: absolute;
+    left: 10vw;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: auto;
+    margin: auto;
+}
+.songinfo img
+{
+    height: 45px;
+    width: 45px;
+    border-radius: 28px;
+    margin-top: 35px;
+    margin-left: 500px;        
+}
+#songName
+{
+    font-size: 1.6rem;
+    font-weight: bold;
+}
